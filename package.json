@@ -1,0 +1,19 @@
+{
+  "name": "titan-shift-steel-horizon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TITAN SHIFT - STEEL HORIZON: third-person 3D action game with a transforming 6x6 truck robot (Three.js / WebGL2).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5180",
+    "build": "vite build && node tools/build-single.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 5181"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "puppeteer-core": "26.3.0",
+    "vite": "8.4.6"
+  }
+}
